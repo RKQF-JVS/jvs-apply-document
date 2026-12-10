@@ -107,12 +107,9 @@ https://www.bilibili.com/video/BV1BN411q79Y
 * 禁止在未备案的情况下，私自使用（包含自用与商用）
 
 
-
 ### 技术交流与商务支持
-<img width="214" height="376" alt="微信图片_20261117172047_92_98" src="https://github.com/user-attachments/assets/f2ce29e5-7a14-4b13-af91-c9890b81e386" />
 
-
-
+<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/2325cff6-1844-4278-a9be-167db0d99356" />
 
 
 
@@ -143,7 +140,7 @@ https://www.bilibili.com/video/BV1BN411q79Y
 
 如因人数限制无法加群时，可加运营同学拉入技术交流群
 
-![谭京](https://github.com/user-attachments/assets/3863ac49-1a19-4f1c-999b-d6290f91f9ff)
+<img width="156" height="222" alt="微信图片_20261210092711_125_98" src="https://github.com/user-attachments/assets/314ac566-5a9a-4966-affd-b0583ca71e4a" />
 
 
 
