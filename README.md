@@ -109,7 +109,7 @@ https://www.bilibili.com/video/BV1BN411q79Y
 
 ### 技术交流与商务支持
 
-<img width="200" height="343" alt="2026年12月15日" src="https://github.com/user-attachments/assets/ef7749b0-a774-4c12-8952-59ae70a3ab58" />
+<img width="203" height="341" alt="微信图片_20261222085931_141_98" src="https://github.com/user-attachments/assets/28e0f20f-f857-4cd7-8329-46aafd5b895e" />
 
 
 
